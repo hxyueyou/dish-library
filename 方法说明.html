@@ -15,6 +15,16 @@ main{padding:24px 40px 60px;max-width:1200px}
 .intro b{color:#8a3b24}
 .flow img{width:100%;height:auto;border:1px solid #e6e0d6;border-radius:12px;background:#fff}
 .hint{margin-top:14px;font-size:13px;color:#8a8a8a}
+.costs{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:0 0 22px}
+.cost{background:#fff;border:1px solid #e6e0d6;border-radius:12px;padding:16px 18px}
+.cost .v{font-size:26px;font-weight:700;color:#8a3b24;line-height:1.2}
+.cost .l{font-size:12.5px;color:#6b6b6b;margin-top:4px}
+.cost .d{font-size:11.5px;color:#9a9a9a;margin-top:2px}
+.breakdown{background:#fff;border:1px solid #e6e0d6;border-radius:12px;padding:18px 24px;margin-bottom:26px}
+.breakdown h3{margin:0 0 10px;font-size:15px;color:#8a3b24;letter-spacing:1px}
+.breakdown table{width:100%;border-collapse:collapse;font-size:13.5px}
+.breakdown td{padding:7px 0;border-bottom:1px dashed #eee}
+.breakdown td:last-child{text-align:right;color:#6b6b6b;white-space:nowrap}
 @media(max-width:820px){body{font-size:15px}header,main,.nav{padding-left:18px;padding-right:18px}}
 </style></head><body>
 <header><h1>方法说明 · 这套灵感库是怎么来的</h1>
@@ -26,6 +36,22 @@ main{padding:24px 40px 60px;max-width:1200px}
     <p>1. 每条提案都标了<b>证据等级</b>——"实拍"是抽帧看过画面，"文案"是只看了标题正文，"机制推演"是按机制库推的、平台不一定有同款。</p>
     <p>2. "参考 ↗"是原始出处；"同类参考 ↗"是同机制的最接近视频，<b>不是这条提案的出处</b>。</p>
     <p>3. 效果图是 AI 生成的<b>品类示意</b>，用来说明"这道菜大概长什么样"，不是真实出品照片。</p>
+  </div>
+  <div class="costs">
+    <div class="cost"><div class="v">$1.7</div><div class="l">数据采集成本</div><div class="d">DataXAPI 按次计费</div></div>
+    <div class="cost"><div class="v">158</div><div class="l">张效果图</div><div class="d">79 条 × 2 版</div></div>
+    <div class="cost"><div class="v">≈3 小时</div><div class="l">端到端耗时</div><div class="d">不含你给的种子</div></div>
+    <div class="cost"><div class="v">0</div><div class="l">人工搜菜次数</div><div class="d">人只做最后复核</div></div>
+  </div>
+  <div class="breakdown">
+    <h3>时间和钱花在哪</h3>
+    <table>
+      <tr><td>采集：抖音 + 小红书按池检索（约 90 次搜索、40 次详情）</td><td>≈ $1.7 · 40 分钟</td></tr>
+      <tr><td>视觉核验：下载视频/图片、抽帧、逐帧判断机制是否成立</td><td>0 元 · 40 分钟</td></tr>
+      <tr><td>客户适配与提案撰写：按价格带、产线、客群改写 79 条</td><td>0 元 · 60 分钟</td></tr>
+      <tr><td>效果图：火山方舟 Seedream 5.0 Flash，1024×1536</td><td>按量 · 30 分钟</td></tr>
+      <tr><td>人工复核：按编号反馈"要 / 不要 + 理由"</td><td>你的时间</td></tr>
+    </table>
   </div>
   <div class="flow">
     <img src="assets/flow.jpg" alt="菜品灵感库工作流程图">
