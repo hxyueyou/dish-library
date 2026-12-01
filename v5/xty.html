@@ -1,0 +1,403 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小汤意 · 菜品灵感库</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#f7f3ec;color:#1d1a16;font-family:"PingFang SC","Hiragino Sans GB",sans-serif;line-height:1.55;padding:0 0 60px}
+header{background:#1d1a16;color:#f7f3ec;padding:28px 32px 22px}
+header h1{font-size:26px;letter-spacing:1px;margin-bottom:6px}
+header .sub{font-size:13px;color:#c9bfb0}
+.stats{display:flex;gap:22px;margin-top:14px;flex-wrap:wrap}
+.stat b{font-size:22px;color:#e8b96a}
+.stat span{font-size:12px;color:#c9bfb0}
+.filters{position:sticky;top:0;background:#f7f3ec;border-bottom:1px solid #e0d7c8;padding:12px 32px;display:flex;gap:8px;flex-wrap:wrap;z-index:9}
+.chip{font-size:12.5px;padding:5px 12px;border:1px solid #c9bfb0;border-radius:20px;background:#fff;cursor:pointer;color:#1d1a16}
+.chip.on{background:#1d1a16;color:#f7f3ec;border-color:#1d1a16}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;padding:18px 32px}
+.card{background:#fff;border:1px solid #e0d7c8;border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:7px}
+.card h3{font-size:15.5px;line-height:1.4}
+.meta{display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-size:11px;padding:2px 8px;border-radius:20px;background:#f2ece1;color:#6b6257}
+.tag.cu{background:#f6e6dd;color:#8a3b24}
+.tag.path{background:#e3eef0;color:#2f5f6b}
+.tag.weak{background:#f0ece4;color:#8a7f72}
+.tag.tier{background:#1d1a16;color:#f7f3ec}
+.ev{font-size:12px;color:#6b6257}
+.ev b{color:#8a3b24}
+.row{display:flex;justify-content:space-between;font-size:12px;color:#8a7f72}
+a.link{font-size:12.5px;color:#8a3b24;text-decoration:none;border-bottom:1px dashed #c9a27e}
+.note{font-size:12px;color:#8a7f72;padding:10px 32px 0}
+footer{font-size:11.5px;color:#8a7f72;padding:26px 32px 0;border-top:1px solid #e0d7c8;margin-top:24px}
+</style></head><body>
+<header><a href="index.html" style="display:inline-block;font-size:13px;color:#c9bfb0;text-decoration:none;margin-bottom:10px">← 返回四个库</a><h1>小汤意 · 菜品灵感库</h1><div class="sub">粤式蒸饭 ｜ 融合简餐（两类分开；面类收，三文治/汉堡不收）</div><div class="stats"><div class="stat"><b>入选条数</b><span>30</span></div><div class="stat"><b>粤式蒸饭</b><span>11</span></div><div class="stat"><b>融合简餐</b><span>19</span></div></div></header>
+<div class="filters"><div class="chip" data-f="全部">全部</div><div class="chip" data-f="主菜">主菜</div><div class="chip" data-f="小吃">小吃</div><div class="chip" data-f="甜品">甜品</div><div class="chip" data-f="融合简餐">融合简餐</div></div>
+<div class="note"></div>
+<div class="grid" id="grid"><div class="card" data-cat="融合简餐" data-cu="疑似">
+  <h3>100元10顿漂亮饭 轻食店别想再挣我一分钱</h3>
+  <div class="meta">
+    <span class="tag tier">融合简餐</span>
+    <span class="tag cu">疑似</span>
+    <span class="tag">融合简餐</span>
+    <span class="tag path">通道C</span>
+  </div>
+  <div class="ev">评论区问地址 <b>0</b> 条 / 抽样 24 条（密度 0%）· 收藏率 73%</div>
+  <div class="row"><span>小红书 · 梁芷榕</span><span>2026-06</span></div>
+  <div class="row"><span>¥100 · 难度2</span><a class="link" href="https://www.xiaohongshu.com/discovery/item/6a3276b1000000000f01cb3a?xsec_token=YBmvplOuRSdVkjmnfRaJr5ODM199sdZ26iFDAdjXU4cSU%3D&amp;xsec_source=app_share" target="_blank">看原视频 ↗</a></div>
+</div>
+<div class="card" data-cat="主菜" data-cu="疑似">
+  <h3>中山试试港澳朋友很喜欢的一间店</h3>
+  <div class="meta">
+    <span class="tag tier">融合简餐</span>
+    <span class="tag cu">疑似</span>
+    <span class="tag">主菜</span>
+    <span class="tag path">通道C</span>
+  </div>
+  <div class="ev">评论区问地址 <b>4</b> 条 / 抽样 40 条（密度 10%）· 收藏率 34%</div>
+  <div class="row"><span>抖音 · 射脚座CC（食肉瘦）</span><span>2026-04</span></div>
+  <div class="row"><span>售价未知 · 难度2</span><a class="link" href="https://www.douyin.com/video/7628195685158442835" target="_blank">看原视频 ↗</a></div>
+</div>
+<div class="card" data-cat="融合简餐" data-cu="疑似">
+  <h3>妈妈超省心一人食简餐 小孩饭菜做这种超好吃的</h3>
+  <div class="meta">
+    <span class="tag tier">融合简餐</span>
+    <span class="tag cu">疑似</span>
+    <span class="tag">融合简餐</span>
+    <span class="tag path">通道C</span>
+  </div>
+  <div class="ev">评论区问地址 <b>0</b> 条 / 抽样 23 条（密度 0%）· 收藏率 32%</div>
+  <div class="row"><span>小红书 · 厚皮橙</span><span>2026-06</span></div>
+  <div class="row"><span>售价未知 · 难度2</span><a class="link" href="https://www.xiaohongshu.com/discovery/item/6a2aae7e0000000035029568?xsec_token=YBSijijA2zG2nqVOIE_DvNnpQNGmKAdEQJG9bqML38rwY%3D&amp;xsec_source=app_share" target="_blank">看原视频 ↗</a></div>
+</div>
+<div class="card" data-cat="融合简餐" data-cu="疑似">
+  <h3>广州新的 超温馨二人食简餐</h3>
+  <div class="meta">
+    <span class="tag tier">融合简餐</span>
+    <span class="tag cu">疑似</span>
+    <span class="tag">融合简餐</span>
+    <span class="tag path">通道C</span>
+  </div>
+  <div class="ev">评论区问地址 <b>0</b> 条 / 抽样 16 条（密度 0%）· 收藏率 129%</div>
+  <div class="row"><span>小红书 · 啊铭铭</span><span>2025-08</span></div>
+  <div class="row"><span>售价未知 · 难度2</span><a class="link" href="https://www.xiaohongshu.com/discovery/item/688c4e05000000000400507c?xsec_token=YBMZ8FcUr4Kj81Lpq2BXOygpR208dr7_3MQHBvbx44v3Y%3D&amp;xsec_source=app_share" target="_blank">看原视频 ↗</a></div>
+</div>
+<div class="card" data-cat="甜品" data-cu="疑似">
+  <h3>深圳6️⃣家宝藏美食精致简餐甜品到街边烟火气</h3>
+  <div class="meta">
+    <span class="tag tier">融合简餐</span>
+    <span class="tag cu">疑似</span>
+    <span class="tag">甜品</span>
+    <span class="tag path">通道C</span>
+  </div>
+  <div class="ev">评论区问地址 <b>2</b> 条 / 抽样 38 条（密度 5%）· 收藏率 29%</div>
+  <div class="row"><span>抖音 · 慢慢溢</span><span>2026-02</span></div>
+  <div class="row"><span>售价未知 · 难度2</span><a class="link" href="https://www.douyin.com/video/7602986229008887994" target="_blank">看原视频 ↗</a></div>
+</div>
+<div class="card" data-cat="融合简餐" data-cu="疑似">
+  <h3>广州第一好吃千层面</h3>
+  <div class="meta">
+    <span class="tag tier">融合简餐</span>
+    <span class="tag cu">疑似</span>
+    <span class="tag">融合简餐</span>
+    <span class="tag path">通道C</span>
+  </div>
+  <div class="ev">评论区问地址 <b>2</b> 条 / 抽样 30 条（密度 6%）· 收藏率 79%</div>
+  <div class="row"><span>小红书 · 🍓草莓公主</span><span>2025-06</span></div>
+  <div class="row"><span>售价未知 · 难度2</span><a class="link" href="https://www.xiaohongshu.com/discovery/item/68441d55000000002100f7b2?xsec_token=YBfGRJxk2aj6y4LnF52AXsUp9id0j3xoROmc5PB5bM2Rg%3D&amp;xsec_source=app_share" target="_blank">看原视频 ↗</a></div>
+</div>
+<div class="card" data-cat="主菜" data-cu="疑似">
+  <h3>上城的路边小店真的好好吃</h3>
+  <div class="meta">
+    <span class="tag tier">融合简餐</span>
+    <span class="tag cu">疑似</span>
+    <span class="tag">主菜</span>
+    <span class="tag path">通道C</span>
+  </div>
+  <div class="ev">评论区问地址 <b>5</b> 条 / 抽样 40 条（密度 12%）· 收藏率 46%</div>
+  <div class="row"><span>抖音 · 感觉自己累累的</span><span>2026-04</span></div>
+  <div class="row"><span>售价未知 · 难度2</span><a class="link" href="https://www.douyin.com/video/7627005762044250228" target="_blank">看原视频 ↗</a></div>
+</div>
+<div class="card" data-cat="小吃" data-cu="疑似">
+  <h3>乐山一天吃了8️⃣家 这两家真的太顶了‼️</h3>
+  <div class="meta">
+    <span class="tag tier">融合简餐</span>
+    <span class="tag cu">疑似</span>
+    <span class="tag">小吃</span>
+    <span class="tag path">通道C</span><span class="tag weak">合集</span>
+  </div>
+  <div class="ev">评论区问地址 <b>0</b> 条 / 抽样 25 条（密度 0%）· 收藏率 58%</div>
+  <div class="row"><span>小红书 · 🥑牛油果的日常</span><span>2026-08</span></div>
+  <div class="row"><span>售价未知 · 难度2</span><a class="link" href="https://www.xiaohongshu.com/discovery/item/6a6e0d2a00000000350171c6?xsec_token=YBa7UzhOi76pb7wLcdqEE8EWYkI7sp0YHgM-T9xI-1NLk%3D&amp;xsec_source=app_share" target="_blank">看原视频 ↗</a></div>
+</div>
+<div class="card" data-cat="主菜" data-cu="疑似">
+  <h3>太原好吃的小店果然不在市面上流通 都藏在深巷子里</h3>
+  <div class="meta">
+    <span class="tag tier">粤式蒸饭</span>
+    <span class="tag cu">疑似</span>
+    <span class="tag">主菜</span>
+    <span class="tag path">通道C</span>
+  </div>
+  <div class="ev">评论区问地址 <b>3</b> 条 / 抽样 40 条（密度 7%）· 收藏率 61%</div>
+  <div class="row"><span>抖音 · 饱胀少女</span><span>2026-11</span></div>
+  <div class="row"><span>售价未知 · 难度1</span><a class="link" href="https://www.douyin.com/video/7704695734432854437" target="_blank">看原视频 ↗</a></div>
+</div>
+<div class="card" data-cat="融合简餐" data-cu="疑似">
+  <h3>又来吃广州最好吃的千层面</h3>
+  <div class="meta">
+    <span class="tag tier">融合简餐</span>
+    <span class="tag cu">疑似</span>
+    <span class="tag">融合简餐</span>
+    <span class="tag path">通道C</span>
+  </div>
+  <div class="ev">评论区问地址 <b>2</b> 条 / 抽样 30 条（密度 6%）· 收藏率 88%</div>
+  <div class="row"><span>小红书 · 🍓草莓公主</span><span>2025-11</span></div>
+  <div class="row"><span>售价未知 · 难度2</span><a class="link" href="https://www.xiaohongshu.com/discovery/item/690b45eb00000000050382c8?xsec_token=YBDG6Ptq8MBMi6HabDbLy1VykOy40Pw2wY4R-9LagjyQI%3D&amp;xsec_source=app_share" target="_blank">看原视频 ↗</a></div>
+</div>
+<div class="card" data-cat="主菜" data-cu="疑似">
+  <h3>身为六安人 这家干了几十年的老式煲仔饭我竟然不知</h3>
+  <div class="meta">
+    <span class="tag tier">粤式蒸饭</span>
+    <span class="tag cu">疑似</span>
+    <span class="tag">主菜</span>
+    <span class="tag path">通道C</span>
+  </div>
+  <div class="ev">评论区问地址 <b>5</b> 条 / 抽样 39 条（密度 12%）· 收藏率 28%</div>
+  <div class="row"><span>抖音 · 老王不老王</span><span>2026-11</span></div>
+  <div class="row"><span>售价未知 · 难度1</span><a class="link" href="https://www.douyin.com/video/7704141930469756066" target="_blank">看原视频 ↗</a></div>
+</div>
+<div class="card" data-cat="主菜" data-cu="疑似">
+  <h3>汕头不愧是大城市 吃上了板前煲仔饭</h3>
+  <div class="meta">
+    <span class="tag tier">粤式蒸饭</span>
+    <span class="tag cu">疑似</span>
+    <span class="tag">主菜</span>
+    <span class="tag path">通道C</span>
+  </div>
+  <div class="ev">评论区问地址 <b>4</b> 条 / 抽样 40 条（密度 10%）· 收藏率 58%</div>
+  <div class="row"><span>抖音 · 圆刘刘</span><span>2026-03</span></div>
+  <div class="row"><span>售价未知 · 难度1</span><a class="link" href="https://www.douyin.com/video/7617086747104538737" target="_blank">看原视频 ↗</a></div>
+</div>
+<div class="card" data-cat="融合简餐" data-cu="疑似">
+  <h3>广州一周吃三次的千层面</h3>
+  <div class="meta">
+    <span class="tag tier">融合简餐</span>
+    <span class="tag cu">疑似</span>
+    <span class="tag">融合简餐</span>
+    <span class="tag path">通道C</span>
+  </div>
+  <div class="ev">评论区问地址 <b>2</b> 条 / 抽样 30 条（密度 6%）· 收藏率 71%</div>
+  <div class="row"><span>小红书 · 🍓草莓公主</span><span>2025-11</span></div>
+  <div class="row"><span>售价未知 · 难度2</span><a class="link" href="https://www.xiaohongshu.com/discovery/item/690b4b990000000005030a9d?xsec_token=YBDG6Ptq8MBMi6HabDbLy1V7eArCJ4XQ5nn7Phjyx43wE%3D&amp;xsec_source=app_share" target="_blank">看原视频 ↗</a></div>
+</div>
+<div class="card" data-cat="主菜" data-cu="疑似">
+  <h3>第43集 在大连 超可爱的面包简餐店</h3>
+  <div class="meta">
+    <span class="tag tier">融合简餐</span>
+    <span class="tag cu">疑似</span>
+    <span class="tag">主菜</span>
+    <span class="tag path">通道C</span>
+  </div>
+  <div class="ev">评论区问地址 <b>5</b> 条 / 抽样 37 条（密度 13%）· 收藏率 46%</div>
+  <div class="row"><span>抖音 · 小曹同学吃什么</span><span>2026-05</span></div>
+  <div class="row"><span>售价未知 · 难度2</span><a class="link" href="https://www.douyin.com/video/7638217175496543539" target="_blank">看原视频 ↗</a></div>
+</div>
+<div class="card" data-cat="主菜" data-cu="江西">
+  <h3>江西白切鸡</h3>
+  <div class="meta">
+    <span class="tag tier">粤式蒸饭</span>
+    <span class="tag cu">江西</span>
+    <span class="tag">主菜</span>
+    <span class="tag path">通道C</span>
+  </div>
+  <div class="ev">评论区问地址 <b>3</b> 条 / 抽样 20 条（密度 15%）· 收藏率 80%</div>
+  <div class="row"><span>抖音 · 0.9</span><span>2026-10</span></div>
+  <div class="row"><span>售价未知 · 难度1</span><a class="link" href="https://www.douyin.com/video/7699773565893184819" target="_blank">看原视频 ↗</a></div>
+</div>
+<div class="card" data-cat="主菜" data-cu="疑似">
+  <h3>重庆大学城｜轻食简餐推荐～</h3>
+  <div class="meta">
+    <span class="tag tier">融合简餐</span>
+    <span class="tag cu">疑似</span>
+    <span class="tag">主菜</span>
+    <span class="tag path">通道C</span>
+  </div>
+  <div class="ev">评论区问地址 <b>2</b> 条 / 抽样 40 条（密度 5%）· 收藏率 52%</div>
+  <div class="row"><span>抖音 · 月亮在这里</span><span>2026-10</span></div>
+  <div class="row"><span>售价未知 · 难度2</span><a class="link" href="https://www.douyin.com/video/7699132537977610235" target="_blank">看原视频 ↗</a></div>
+</div>
+<div class="card" data-cat="主菜" data-cu="疑似">
+  <h3>一瞬间开得贵阳到处都是 还能排队的轻食店 到底是</h3>
+  <div class="meta">
+    <span class="tag tier">融合简餐</span>
+    <span class="tag cu">疑似</span>
+    <span class="tag">主菜</span>
+    <span class="tag path">通道C</span>
+  </div>
+  <div class="ev">评论区问地址 <b>3</b> 条 / 抽样 40 条（密度 7%）· 收藏率 24%</div>
+  <div class="row"><span>抖音 · 嘴叼杨百万</span><span>2026-11</span></div>
+  <div class="row"><span>售价未知 · 难度2</span><a class="link" href="https://www.douyin.com/video/7707268551458992808" target="_blank">看原视频 ↗</a></div>
+</div>
+<div class="card" data-cat="主菜" data-cu="疑似">
+  <h3>杭州｜这就是我一直在杭州寻找的煲仔饭</h3>
+  <div class="meta">
+    <span class="tag tier">粤式蒸饭</span>
+    <span class="tag cu">疑似</span>
+    <span class="tag">主菜</span>
+    <span class="tag path">通道C</span>
+  </div>
+  <div class="ev">评论区问地址 <b>2</b> 条 / 抽样 36 条（密度 5%）· 收藏率 63%</div>
+  <div class="row"><span>抖音 · 朝晖队长Louis</span><span>2026-07</span></div>
+  <div class="row"><span>售价未知 · 难度1</span><a class="link" href="https://www.douyin.com/video/7663418943486430527" target="_blank">看原视频 ↗</a></div>
+</div>
+<div class="card" data-cat="主菜" data-cu="湖南">
+  <h3>浏阳蒸菜</h3>
+  <div class="meta">
+    <span class="tag tier">粤式蒸饭</span>
+    <span class="tag cu">湖南</span>
+    <span class="tag">主菜</span>
+    <span class="tag path">通道C</span>
+  </div>
+  <div class="ev">评论区问地址 <b>2</b> 条 / 抽样 40 条（密度 5%）· 收藏率 20%</div>
+  <div class="row"><span>抖音 · 李美美饿了</span><span>2025-11</span></div>
+  <div class="row"><span>售价未知 · 难度1</span><a class="link" href="https://www.douyin.com/video/7571047436979193969" target="_blank">看原视频 ↗</a></div>
+</div>
+<div class="card" data-cat="小吃" data-cu="疑似">
+  <h3>10r一盒 10r一盒 10r一盒 重要事情说三</h3>
+  <div class="meta">
+    <span class="tag tier">融合简餐</span>
+    <span class="tag cu">疑似</span>
+    <span class="tag">小吃</span>
+    <span class="tag path">通道C</span>
+  </div>
+  <div class="ev">评论区问地址 <b>0</b> 条 / 抽样 30 条（密度 0%）· 收藏率 32%</div>
+  <div class="row"><span>小红书 · 一块八珍饼</span><span>2026-08</span></div>
+  <div class="row"><span>售价未知 · 难度2</span><a class="link" href="https://www.xiaohongshu.com/discovery/item/6a7e6e37000000002402d78e?xsec_token=YByEycdSunc07afpyM2iiSBS8CncBIPvZaDFnblvLrkf8%3D&amp;xsec_source=app_share" target="_blank">看原视频 ↗</a></div>
+</div>
+<div class="card" data-cat="主菜" data-cu="疑似">
+  <h3>江汉路开了二十多年的苍蝇小店…这口煲仔饭我能吃一</h3>
+  <div class="meta">
+    <span class="tag tier">粤式蒸饭</span>
+    <span class="tag cu">疑似</span>
+    <span class="tag">主菜</span>
+    <span class="tag path">通道C</span>
+  </div>
+  <div class="ev">评论区问地址 <b>5</b> 条 / 抽样 24 条（密度 20%）· 收藏率 13%</div>
+  <div class="row"><span>抖音 · 菠萝不嗷🍍</span><span>2026-08</span></div>
+  <div class="row"><span>售价未知 · 难度1</span><a class="link" href="https://www.douyin.com/video/7680196787746963114" target="_blank">看原视频 ↗</a></div>
+</div>
+<div class="card" data-cat="主菜" data-cu="疑似">
+  <h3>普宁 10块钱的蒸饭一定要来试试 @DOU+小助</h3>
+  <div class="meta">
+    <span class="tag tier">粤式蒸饭</span>
+    <span class="tag cu">疑似</span>
+    <span class="tag">主菜</span>
+    <span class="tag path">通道C</span>
+  </div>
+  <div class="ev">评论区问地址 <b>2</b> 条 / 抽样 18 条（密度 11%）· 收藏率 23%</div>
+  <div class="row"><span>抖音 · 蓝胖子bluer</span><span>2025-09</span></div>
+  <div class="row"><span>¥10 · 难度1</span><a class="link" href="https://www.douyin.com/video/7547191062277213500" target="_blank">看原视频 ↗</a></div>
+</div>
+<div class="card" data-cat="融合简餐" data-cu="疑似">
+  <h3>小木屋拌饭招募｜40位新品体验官0元试吃</h3>
+  <div class="meta">
+    <span class="tag tier">融合简餐</span>
+    <span class="tag cu">疑似</span>
+    <span class="tag">融合简餐</span>
+    <span class="tag path">通道C</span>
+  </div>
+  <div class="ev">评论区问地址 <b>1</b> 条 / 抽样 30 条（密度 3%）· 收藏率 82%</div>
+  <div class="row"><span>小红书 · 小木屋拌饭宣传官</span><span>2026-10</span></div>
+  <div class="row"><span>售价未知 · 难度2</span><a class="link" href="https://www.xiaohongshu.com/discovery/item/6adad3b20000000033031473?xsec_token=YBwF1Qb5TsDUcny5dSII1wzp1uY3zUcJOMJNHLv87qbRs%3D&amp;xsec_source=app_share" target="_blank">看原视频 ↗</a></div>
+</div>
+<div class="card" data-cat="主菜" data-cu="疑似">
+  <h3>大连新开的 小韩同款漂亮轻食店 已经3刷</h3>
+  <div class="meta">
+    <span class="tag tier">融合简餐</span>
+    <span class="tag cu">疑似</span>
+    <span class="tag">主菜</span>
+    <span class="tag path">通道C</span>
+  </div>
+  <div class="ev">评论区问地址 <b>2</b> 条 / 抽样 17 条（密度 11%）· 收藏率 39%</div>
+  <div class="row"><span>抖音 · 行走的肉丝儿</span><span>2026-10</span></div>
+  <div class="row"><span>售价未知 · 难度2</span><a class="link" href="https://www.douyin.com/video/7698285880989310202" target="_blank">看原视频 ↗</a></div>
+</div>
+<div class="card" data-cat="主菜" data-cu="疑似">
+  <h3>最近都是大鱼大肉 吃肥了好几斤 今天去福田九方这</h3>
+  <div class="meta">
+    <span class="tag tier">融合简餐</span>
+    <span class="tag cu">疑似</span>
+    <span class="tag">主菜</span>
+    <span class="tag path">通道C</span>
+  </div>
+  <div class="ev">评论区问地址 <b>2</b> 条 / 抽样 11 条（密度 18%）· 收藏率 13%</div>
+  <div class="row"><span>抖音 · 欢吃深圳</span><span>2022-02</span></div>
+  <div class="row"><span>售价未知 · 难度2</span><a class="link" href="https://www.douyin.com/video/7066378041584291113" target="_blank">看原视频 ↗</a></div>
+</div>
+<div class="card" data-cat="主菜" data-cu="疑似">
+  <h3>六安最怕关门的一家轻食店 之无油土豆牛肉丝 我的</h3>
+  <div class="meta">
+    <span class="tag tier">融合简餐</span>
+    <span class="tag cu">疑似</span>
+    <span class="tag">主菜</span>
+    <span class="tag path">通道B/C</span>
+  </div>
+  <div class="ev">评论区问地址 <b>7</b> 条 / 抽样 22 条（密度 31%）· 收藏率 20%</div>
+  <div class="row"><span>抖音 · 浩克四驱🧲</span><span>2026-07</span></div>
+  <div class="row"><span>售价未知 · 难度2</span><a class="link" href="https://www.douyin.com/video/7658219214940044915" target="_blank">看原视频 ↗</a></div>
+</div>
+<div class="card" data-cat="融合简餐" data-cu="疑似">
+  <h3>米村拌饭最推荐哪道菜 中午去吃</h3>
+  <div class="meta">
+    <span class="tag tier">融合简餐</span>
+    <span class="tag cu">疑似</span>
+    <span class="tag">融合简餐</span>
+    <span class="tag path">通道C</span>
+  </div>
+  <div class="ev">评论区问地址 <b>0</b> 条 / 抽样 30 条（密度 0%）· 收藏率 57%</div>
+  <div class="row"><span>小红书 · 一天八杯水</span><span>2026-06</span></div>
+  <div class="row"><span>售价未知 · 难度2</span><a class="link" href="https://www.xiaohongshu.com/discovery/item/6a3f32c2000000001702a50d?xsec_token=YBh0YTbsxPbAS8uyxQJtCT1eQepFEniDXy7PN2vHncDWY%3D&amp;xsec_source=app_share" target="_blank">看原视频 ↗</a></div>
+</div>
+<div class="card" data-cat="主菜" data-cu="疑似">
+  <h3>干饭搭配大赛 你的梦中套餐自己组</h3>
+  <div class="meta">
+    <span class="tag tier">粤式蒸饭</span>
+    <span class="tag cu">疑似</span>
+    <span class="tag">主菜</span>
+    <span class="tag path">通道C</span>
+  </div>
+  <div class="ev">评论区问地址 <b>0</b> 条 / 抽样 30 条（密度 0%）· 收藏率 73%</div>
+  <div class="row"><span>小红书 · 真功夫</span><span>2026-11</span></div>
+  <div class="row"><span>售价未知 · 难度1</span><a class="link" href="https://www.xiaohongshu.com/discovery/item/6af01f4300000000030142b8?xsec_token=YBoBJZXB24BtgIMELa-khaB5ZMK03DdoTy9Ct-25vBKtw%3D&amp;xsec_source=app_share" target="_blank">看原视频 ↗</a></div>
+</div>
+<div class="card" data-cat="主菜" data-cu="疑似">
+  <h3>感谢顺德本地人带路藏在巷子里的煲仔饭 据说开了三</h3>
+  <div class="meta">
+    <span class="tag tier">粤式蒸饭</span>
+    <span class="tag cu">疑似</span>
+    <span class="tag">主菜</span>
+    <span class="tag path">通道弱</span><span class="tag weak">弱证据</span>
+  </div>
+  <div class="ev">评论区问地址 <b>6</b> 条 / 抽样 37 条（密度 16%）· 收藏率 4%</div>
+  <div class="row"><span>抖音 · 天才少女小酒</span><span>2026-03</span></div>
+  <div class="row"><span>售价未知 · 难度1</span><a class="link" href="https://www.douyin.com/video/7615105434131070646" target="_blank">看原视频 ↗</a></div>
+</div>
+<div class="card" data-cat="主菜" data-cu="疑似">
+  <h3>珠海莲花路背后的潮汕煲仔饭 你有多久没来吃过了</h3>
+  <div class="meta">
+    <span class="tag tier">粤式蒸饭</span>
+    <span class="tag cu">疑似</span>
+    <span class="tag">主菜</span>
+    <span class="tag path">通道弱</span><span class="tag weak">弱证据</span>
+  </div>
+  <div class="ev">评论区问地址 <b>5</b> 条 / 抽样 32 条（密度 15%）· 收藏率 3%</div>
+  <div class="row"><span>抖音 · 登科吃玩攻略</span><span>2021-04</span></div>
+  <div class="row"><span>售价未知 · 难度1</span><a class="link" href="https://www.douyin.com/video/6946031607140584744" target="_blank">看原视频 ↗</a></div>
+</div></div>
+<footer>数据来源：抖音 / 小红书（DataXAPI）· 入库标准：评论区问地址（通道A≥10条 / 通道B密度≥30% / 通道C收藏率）· 弱证据=定向补货</footer>
+<script>
+document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{
+  document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));
+  c.classList.add('on');
+  const f=c.dataset.f;
+  document.querySelectorAll('.card').forEach(cd=>{
+    cd.style.display=(f==='全部'||cd.dataset.cat===f)?'':'none';
+  });
+});
+</script></body></html>
